@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "TapMindSDK",
     platforms: [
-        .iOS(.v13) // The minimum iOS version your SDK supports
+        .iOS(.v15) // The minimum iOS version your SDK supports
     ],
     products: [
         // This is what users will see when they add the package
